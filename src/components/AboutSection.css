@@ -1,0 +1,25 @@
+.about-section { display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: clamp(55px, 8vw, 105px); padding-block: 102px 108px; }
+.about-photo-column { position: relative; min-width: 0; padding: 0 21px 20px 0; }
+.about-photo { width: 100%; height: 460px; object-fit: cover; border: 5px solid var(--white); border-radius: 25px; box-shadow: 0 12px 35px #39362b12; }
+.about-photo-caption { position: absolute; right: 0; bottom: 0; min-height: 51px; display: flex; align-items: center; gap: 9px; padding: 0 17px; border: 1px solid #eae8e0; border-radius: 14px; color: var(--sage-dark); background: var(--white); box-shadow: 0 6px 21px #25291f12; font: italic 15px var(--serif); }
+.about-content { padding-block: 5px; }
+.about-content h2, .section-heading h2, .contact-copy h2 { margin: 0 0 18px; color: #353730; font: 400 clamp(35px, 4vw, 46px)/1.2 var(--serif); letter-spacing: -1.15px; }
+.about-intro { margin-bottom: 10px; color: #55574f; font-size: 14px; line-height: 1.8; }
+.about-copy { margin-bottom: 23px; color: #686a62; font-size: 13px; line-height: 1.8; }
+.about-details { display: grid; gap: 13px; margin-bottom: 24px; }
+.about-detail { display: flex; align-items: flex-start; gap: 11px; }
+.about-detail-icon { width: 28px; height: 28px; flex: 0 0 28px; display: grid; place-items: center; border-radius: 50%; color: var(--sage-dark); background: #edf0e9; }
+.about-detail > span:last-child { display: flex; flex-direction: column; gap: 3px; padding-top: 1px; }
+.about-detail strong { color: #41433c; font-size: 12px; font-weight: 600; }
+.about-detail small { color: #686a62; font-size: 11px; line-height: 1.55; }
+
+@media (max-width: 800px) {
+  .about-section { grid-template-columns: .9fr 1.1fr; gap: 35px; padding-block: 76px; }
+  .about-photo { height: 390px; }
+}
+@media (max-width: 650px) {
+  .about-section { grid-template-columns: 1fr; gap: 34px; padding-block: 66px 73px; }
+  .about-photo-column { max-width: 460px; }
+  .about-photo { height: min(105vw, 420px); }
+  .about-content h2, .section-heading h2, .contact-copy h2 { font-size: 37px; }
+}

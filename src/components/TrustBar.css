@@ -1,0 +1,13 @@
+.trust-bar { padding: 0 24px; border-block: 1px solid #e9e7e0; background: #f3f2ed; }
+.trust-bar-inner { width: min(950px, 100%); min-height: 91px; display: flex; align-items: center; justify-content: space-between; gap: 30px; margin-inline: auto; }
+.trust-item { display: flex; align-items: center; gap: 13px; color: var(--sage-dark); }
+.trust-item > span { display: flex; flex-direction: column; gap: 5px; }
+.trust-item strong { color: #3e4039; font: 500 16px var(--serif); }
+.trust-item small { color: #686a62; font-size: 11px; }
+
+@media (max-width: 700px) {
+  .trust-bar { padding: 18px 20px; }
+  .trust-bar-inner { min-height: auto; display: grid; grid-template-columns: 1fr; gap: 17px; }
+  .trust-item { gap: 11px; }
+  .trust-item strong { font-size: 15px; }
+}
